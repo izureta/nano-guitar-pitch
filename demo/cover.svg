@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="272" viewBox="0 0 1040 272" role="img" aria-labelledby="title desc">
+  <title id="title">Nano Guitar Pitch</title>
+  <desc id="desc">Polyphonic guitar transcription. The waveform and 43 detected notes come from Afterglow in the offline player.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".3">
+      <stop stop-color="#101416"/><stop offset="1" stop-color="#171d22"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#60e6c0"/><stop offset="1" stop-color="#50b7bf"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="1039" height="271" rx="22" fill="url(#base)" stroke="#293439"/>
+  <g font-family="'Segoe UI',Arial,Helvetica,sans-serif" fill="#f6fafb">
+    <g transform="translate(40 43) scale(1.25)">
+      <rect width="38" height="38" rx="11" fill="#60e6c0"/>
+      <path d="M7.5 17v5m5.75-11v16m5.75-20v24m5.75-18v12m5.75-9v5" fill="none" stroke="#0d2020" stroke-linecap="round" stroke-width="3.2"/>
+    </g>
+    <text x="103" y="81" font-size="43" font-weight="700" letter-spacing="-1.45">Nano Guitar Pitch</text>
+    <text x="40" y="132" font-size="25" fill="#b7c3cb">Polyphonic guitar transcription</text>
+    <path d="M40 159H474" stroke="#323d43"/>
+    <g font-weight="700" font-size="29" letter-spacing="-.65">
+      <text x="40" y="201" fill="#60e6c0">90.23%</text>
+      <text x="215" y="201">208K</text>
+      <text x="356" y="201">866 KB</text>
+    </g>
+    <g fill="#b0bdc6" font-size="17">
+      <text x="40" y="228">GuitarSet OnP F1</text>
+      <text x="215" y="228">Parameters</text>
+      <text x="356" y="228">Checkpoint</text>
+    </g>
+  </g>
+  <g transform="translate(534 9)">
+    <path d="M2 27v40M6 25v44M10 31v32M14 29v36M18 29v36M22 33v28M26 28v38M30 27v40M34 31v32M38 26v42M42 28v38M46 32v30M50 20v54M54 22v50M58 25v44M62 25v44M66 28v38M70 33v28M74 27v40M78 32v30M82 28v38M86 29v36M90 32v30M94 26v42M98 27v40M102 31v32M106 29v36M110 30v34M114 34v26M118 26v42M122 29v36M126 33v28M130 26v42M134 28v38M138 32v30M142 21v52M146 24v46M150 27v40M154 23v48M158 27v40M162 27v40M166 28v38M170 32v30M174 28v38M178 28v38M182 31v32M186 26v42M190 27v40M194 32v30M198 28v38M202 30v34M206 34v26M210 26v42M214 29v36M218 33v28M222 27v40M226 29v36M230 32v30M234 21v52M238 25v44M242 27v40M246 23v48M250 27v40M254 26v42M258 26v42M262 33v28M266 28v38M270 29v36M274 31v32M278 25v44M282 27v40M286 31v32M290 29v36M294 30v34M298 31v32M302 27v40M306 30v34M310 32v30M314 25v44M318 28v38M322 25v44M326 19v56M330 22v50M334 22v50M338 22v50M342 25v44M346 27v40M350 28v38M354 32v30M358 27v40M362 28v38M366 34v26M370 21v52M374 16v62M378 21v52M382 22v50M386 25v44M390 28v38M394 30v34M398 32v30M402 34v26M406 36v22M410 37v20M414 39v16M418 40v14M422 41v12M426 41v12M430 41v12M434 41v12M438 41v12M442 42v10M446 42v10M450 45v4M454 46v2M458 46v2M462 46v2" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-6" y="92" width="476" height="142" rx="9" fill="#101417"/>
+    <path d="M0 92v142M31 92v142M62 92v142M93 92v142M124 92v142M155 92v142M186 92v142M217 92v142M247 92v142M278 92v142M309 92v142M340 92v142M371 92v142M402 92v142M433 92v142M464 92v142M0 99h464M0 120h464M0 141h464M0 162h464M0 183h464M0 204h464M0 225h464" fill="none" stroke="#252e33"/>
+    <g fill="#60e6c0">
+    <rect x="3" y="208" width="45" height="5.6" rx="2.8"/>
+    <rect x="15" y="179" width="61" height="5.6" rx="2.8"/>
+    <rect x="26" y="146" width="34" height="5.6" rx="2.8"/>
+    <rect x="38" y="130" width="22" height="5.6" rx="2.8"/>
+    <rect x="49" y="101" width="35" height="5.6" rx="2.8"/>
+    <rect x="49" y="208" width="38" height="5.6" rx="2.8"/>
+    <rect x="61" y="130" width="17" height="5.6" rx="2.8"/>
+    <rect x="72" y="146" width="21" height="5.6" rx="2.8"/>
+    <rect x="84" y="117" width="12" height="5.6" rx="2.8"/>
+    <rect x="95" y="224" width="45" height="5.6" rx="2.8"/>
+    <rect x="106" y="195" width="65" height="5.6" rx="2.8"/>
+    <rect x="118" y="158" width="27" height="5.6" rx="2.8"/>
+    <rect x="129" y="146" width="11" height="5.6" rx="2.8"/>
+    <rect x="141" y="224" width="36" height="5.6" rx="2.8"/>
+    <rect x="141" y="146" width="13" height="5.6" rx="2.8"/>
+    <rect x="141" y="130" width="32" height="5.6" rx="2.8"/>
+    <rect x="152" y="117" width="18" height="5.6" rx="2.8"/>
+    <rect x="164" y="146" width="20" height="5.6" rx="2.8"/>
+    <rect x="175" y="130" width="12" height="5.6" rx="2.8"/>
+    <rect x="187" y="195" width="45" height="5.6" rx="2.8"/>
+    <rect x="198" y="167" width="39" height="5.6" rx="2.8" fill="#ffb570"/>
+    <rect x="209" y="150" width="34" height="5.6" rx="2.8" fill="#ffb570"/>
+    <rect x="221" y="130" width="22" height="5.6" rx="2.8" fill="#ffb570"/>
+    <rect x="233" y="195" width="36" height="5.6" rx="2.8" fill="#ffb570"/>
+    <rect x="233" y="117" width="32" height="5.6" rx="2.8" fill="#ffb570"/>
+    <rect x="244" y="101" width="18" height="5.6" rx="2.8"/>
+    <rect x="256" y="130" width="20" height="5.6" rx="2.8"/>
+    <rect x="267" y="117" width="13" height="5.6" rx="2.8"/>
+    <rect x="278" y="216" width="45" height="5.6" rx="2.8"/>
+    <rect x="290" y="187" width="56" height="5.6" rx="2.8"/>
+    <rect x="301" y="158" width="22" height="5.6" rx="2.8"/>
+    <rect x="312" y="150" width="22" height="5.6" rx="2.8"/>
+    <rect x="324" y="216" width="36" height="5.6" rx="2.8"/>
+    <rect x="324" y="138" width="21" height="5.6" rx="2.8"/>
+    <rect x="335" y="117" width="17" height="5.6" rx="2.8"/>
+    <rect x="346" y="138" width="24" height="5.6" rx="2.8"/>
+    <rect x="358" y="150" width="12" height="5.6" rx="2.8"/>
+    <rect x="370" y="208" width="92" height="5.6" rx="2.8"/>
+    <rect x="370" y="179" width="86" height="5.6" rx="2.8"/>
+    <rect x="371" y="158" width="85" height="5.6" rx="2.8"/>
+    <rect x="371" y="146" width="86" height="5.6" rx="2.8"/>
+    <rect x="372" y="130" width="84" height="5.6" rx="2.8"/>
+    <rect x="373" y="109" width="82" height="5.6" rx="2.8"/>
+    </g>
+    <path d="M236 19v216" stroke="#ffb570" stroke-width="1.8"/>
+    <path d="M230 14h12v5l-6 6-6-6Z" fill="#ffb570"/>
+  </g>
+</svg>

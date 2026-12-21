@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-guitar-pitch"
+version = "0.1.0"
+description = "Polyphonic guitar transcription from WAV to MIDI with 208,003 parameters"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "torch>=2.5", "mido>=1.3"]
+
+[project.urls]
+"Hugging Face" = "https://huggingface.co/izureta/nano-guitar-pitch"
+
+[project.readme]
+content-type = "text/markdown"
+text = '''
+# Nano Guitar Pitch
+
+Turn a guitar WAV into editable MIDI or JSON. Transcribe riffs, chords and solos locally on CPU or CUDA. The package includes the 866 KB checkpoint.
+
+```sh
+python -m pip install nano-guitar-pitch
+nano-guitar-pitch guitar.wav -o notes.mid
+nano-guitar-pitch guitar.wav -o notes.json
+```
+
+## Python
+
+```python
+from nano_guitar_pitch import Transcriber
+
+model = Transcriber()
+for note in model.transcribe("guitar.wav"):
+    print(note.start_ms, note.end_ms, note.pitch)
+```
+
+Use one isolated guitar track. Each note has a MIDI pitch (E2–B6) and start and end times on a 20 ms grid. MIDI velocity is fixed. The model does not estimate strings, frets or bends.
+
+## Model
+
+**208,003 parameters · 90.23% onset-and-pitch F1 on GuitarSet.** The score averages 240 files from 120 performances. Training and evaluation share the same six players. Earlier experiments used some test material.
+
+[Model card and weights on Hugging Face](https://huggingface.co/izureta/nano-guitar-pitch)
+'''
+
+[project.optional-dependencies]
+benchmark = ["mir_eval==0.8.2", "symusic==0.6.0", "remi-z==0.8.1", "setuptools>=69,<81"]
+
+[project.scripts]
+nano-guitar-pitch = "nano_guitar_pitch.__main__:main"
+
+[tool.setuptools]
+packages = ["nano_guitar_pitch"]
+
+[tool.setuptools.package-data]
+nano_guitar_pitch = ["weights.pt"]
+
+[tool.ruff]
+line-length = 105
